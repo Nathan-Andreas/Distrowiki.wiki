@@ -4,5 +4,5 @@ Veebileht on abiks peamiselt algajatele, kes pole enne Linuxi maailmaga kokku pu
 
 Veebilehe taga olid Mattias Kimst, Nathan-Andreas Lillipuu ja Siim Nigul.
 
-Iga tiimiliige koostas kaks alamlehte, Mattias tegi pealehe, Andreas tegeles js-iga ja Siim css-iga.
+Iga tiimiliige koostas kaks alamlehte, Mattias tegi pealehe, Andreas tegeles JS-iga ja Siim CSS-iga.
 
