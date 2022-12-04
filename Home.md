@@ -6,3 +6,5 @@ Veebilehe taga olid Mattias Kimst, Nathan-Andreas Lillipuu ja Siim Nigul.
 
 Iga tiimiliige koostas kaks alamlehte, Mattias tegi pealehe, Andreas tegeles JS-iga ja Siim CSS-iga.
 
+Arendus toimus kahes branch'is, uued ideed, muudatused preproduction'is ja heaks kiidetud muudatused main branch'i.
+
